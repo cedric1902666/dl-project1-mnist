@@ -1,0 +1,38 @@
+# Dataset & large files (do NOT upload per assignment rules)
+codes/dataset/MNIST/*.gz
+codes/dataset/MNIST/*.ubyte
+
+# Trained weights & experiment outputs
+codes/best_models/
+codes/saved_models/
+best_models/
+*.pickle
+
+# Logs & archives
+*.log
+*.tar.gz
+*.zip
+part_c_chain.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local packaging / duplicate copies
+modelscope_package/
+report_figs/
+Project1_报告*.docx
+project1_results.tar.gz
+cv_hw*.zip
+
+# Keep MNIST README
+!codes/dataset/MNIST/README.md
